@@ -25,12 +25,14 @@ python -m http.server 8000
 
 Gå deretter til http://localhost:8000.
 
-## Publisere
+## Publisere (GitHub Pages)
 
-Mappen kan publiseres som den er på Netlify, GitHub Pages, Vercel eller et annet sted for statiske sider.
+1. Gå til **Settings → Pages** i repoet.
+2. Under *Build and deployment* velger du **Deploy from a branch**, branch `main` og mappe `/ (root)`. Trykk **Save**.
+3. Etter et par minutter ligger siden på `https://skilledgame.github.io/hoursclub/`.
+4. **Eget domene:** skriv `hoursclub.no` under *Custom domain* og legg inn DNS-oppføringene GitHub viser der domenet er kjøpt. Kryss av for *Enforce HTTPS* når det blir mulig.
 
-**Skjemaet på Book fest** er satt opp for Netlify Forms (`data-netlify="true"`). På Netlify fungerer det uten mer oppsett, og forespørslene kommer under *Forms* i Netlify-panelet. Der kan du også slå på e-postvarsel til info@hoursclub.no. Publiseres siden et annet sted, for eksempel på GitHub Pages, sender ikke skjemaet noe. Da trengs en skjematjeneste, for eksempel Formspree.
-
+**Skjemaet på Book fest** sendes via [FormSubmit](https://formsubmit.co) til info@hoursclub.no. Det trengs ingen konto. Første gang noen sender skjemaet, kommer det en e-post til info@hoursclub.no med en lenke som må trykkes for å aktivere skjemaet. Etter det kommer alle forespørsler rett på e-post.
 ## Gjenstår
 
 - **Lenker som mangler:** på Offentlige fester peker «Kjøp billett» (Tikkio), «Del med venner» og de to «Se bilder»-knappene foreløpig til `#`. Bytt dem ut med riktige lenker.
