@@ -1,0 +1,20 @@
+/* HOURS – felles stil. Resten av stilen ligger direkte på elementene i hver side. */
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #0B0B0B; }
+a { color: #fff; text-decoration: none; }
+a:hover { color: #FF4A50; }
+img { max-width: 100%; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #FF4A50; outline-offset: 3px; }
+
+/* Skjema (Book fest) */
+input, select, textarea { box-sizing: border-box; width: 100%; background: #0B0B0B; border: 1.5px solid #3a3a3a; border-radius: 12px; color: #fff; font: 16px Inter, system-ui, sans-serif; padding: 14px 16px; }
+input::placeholder, textarea::placeholder { color: #777; }
+
+/* Meny: hamburgeren vises bare på mobil */
+.menu-toggle { display: none !important; }
+@media (max-width: 760px) {
+  .menu-toggle { display: flex !important; }
+  .site-nav { display: none !important; flex-direction: column; align-items: center; gap: 16px !important; padding: 22px 20px !important; font-size: 20px !important; }
+  .site-nav.is-open { display: flex !important; }
+  .book-btn { font-size: 15px !important; padding: 8px 14px !important; }
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book fest – HOURS</title>
+<meta name="description" content="Send en forespørsel om privat fest med HOURS.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div style="background: #0B0B0B; color: #fff; font-family: Inter, system-ui, sans-serif; min-width: 0">
+
+<header>
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px clamp(20px, 4vw, 48px)">
+    <a href="index.html" aria-label="HOURS forside"><img src="assets/img/logo.png" alt="HOURS" style="height: 44px; width: auto; display: block"></a>
+    <div style="display: flex; align-items: center; gap: 14px">
+      <a href="kontakt.html" class="book-btn" style="font-family: Anton, sans-serif; font-size: 17px; letter-spacing: 0.06em; padding: 10px 20px; border: 2px solid #fff; border-radius: 999px">BOOK FEST</a>
+      <button class="menu-toggle" aria-label="Åpne meny" aria-expanded="false" aria-controls="site-nav" style="width: 48px; height: 48px; background: none; border: 0; color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+  <nav id="site-nav" class="site-nav" aria-label="Hovedmeny" style="background: #D4141C; display: flex; justify-content: center; flex-wrap: wrap; gap: 4px clamp(18px, 3.5vw, 52px); padding: 13px 20px; font-family: Anton, sans-serif; font-size: 18px; letter-spacing: 0.05em">
+    <a href="offentlige-fester.html">OFFENTLIGE FESTER</a><a href="private-fester.html">PRIVATE FESTER</a><a href="kommende-events.html">KOMMENDE EVENTS</a><a href="om-oss.html">OM OSS</a><a href="kontakt.html" style="color: #0B0B0B">KONTAKT</a>
+  </nav>
+</header>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 70px clamp(20px, 4vw, 48px) 40px">
+  <h1 style="margin: 0 0 12px; font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(52px, 7vw, 96px); line-height: 0.95">BOOK FEST</h1>
+  <p style="margin: 0; font-size: 19px; color: #C9C9C9; max-width: 600px; line-height: 1.5">Fortell oss litt om festen, så kommer vi tilbake med et tilbud. Spørsmål om offentlige fester? Send oss en melding på Instagram.</p>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px) 100px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+  <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="flex: 1.6 1 520px; min-width: 0; background: #161616; border-radius: 26px; padding: clamp(24px, 3.5vw, 44px); display: flex; flex-direction: column; gap: 18px">
+    <input type="hidden" name="form-name" value="booking"><p hidden><label>Ikke fyll ut: <input name="bot-field"></label></p>
+    <div style="font-family: Anton, sans-serif; font-size: 30px">SEND FORESPØRSEL</div>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+      <div style="flex: 1 1 220px"><label for="navn" style="display: block; font-weight: 600; font-size: 14px; margin-bottom: 7px">Navn</label><input id="navn" name="navn" required autocomplete="name" placeholder="Fornavn og etternavn"></div>
+      <div style="flex: 1 1 220px"><label for="tlf" style="display: block; font-weight: 600; font-size: 14px; margin-bottom: 7px">Telefon</label><input id="tlf" name="tlf" type="tel" autocomplete="tel" placeholder="000 00 000"></div>
+    </div>
+    <div><label for="epost" style="display: block; font-weight: 600; font-size: 14px; margin-bottom: 7px">E-post</label><input id="epost" name="epost" required type="email" autocomplete="email" placeholder="navn@epost.no"></div>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+      <div style="flex: 1 1 220px"><label for="type" style="display: block; font-weight: 600; font-size: 14px; margin-bottom: 7px">Type fest</label><select id="type" name="type"><option>Skoleball</option><option>Temafest</option><option>Russeslipp</option><option>Annet arrangement</option></select></div>
+      <div style="flex: 1 1 220px"><label for="gruppe" style="display: block; font-weight: 600; font-size: 14px; margin-bottom: 7px">Skole eller gruppe</label><input id="gruppe" name="gruppe" placeholder="F.eks. Heimdal VGS"></div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+      <div style="flex: 1 1 220px"><label for="dato" style="display: block; font-weight: 600; font-size: 14px; margin-bottom: 7px">Ønsket dato</label><input id="dato" name="dato" placeholder="dd.mm.åååå"></div>
+      <div style="flex: 1 1 220px"><label for="antall" style="display: block; font-weight: 600; font-size: 14px; margin-bottom: 7px">Antall gjester</label><input id="antall" name="antall" placeholder="F.eks. 250"><div style="color: #9a9a9a; font-size: 13px; margin-top: 6px">Over 300? Vi finner et større lokale.</div></div>
+    </div>
+    <div><label for="melding" style="display: block; font-weight: 600; font-size: 14px; margin-bottom: 7px">Fortell oss mer</label><textarea id="melding" name="melding" rows="5" placeholder="Tema, ønsker, spørsmål …" style="resize: vertical"></textarea></div>
+    <button type="submit" style="align-self: flex-start; background: #D4141C; color: #fff; border: 0; cursor: pointer; font-family: Anton, sans-serif; font-size: 20px; letter-spacing: 0.04em; padding: 16px 34px; border-radius: 12px">SEND FORESPØRSEL</button>
+    <div style="color: #9a9a9a; font-size: 14px">Uforpliktende. Vi svarer så fort vi kan.</div>
+  </form>
+
+  <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+    <div style="background: #D4141C; border-radius: 22px; padding: 26px 28px">
+      <div style="font-family: Anton, sans-serif; font-size: 15px; letter-spacing: 0.1em; color: #FFD6D8">HVOR?</div>
+      <div style="padding: 12px 0 14px; border-bottom: 1px solid rgba(255,255,255,0.3)">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px"><span style="font-family: Anton, sans-serif; font-size: 24px; line-height: 1.1">ULVEN SCENE</span><span style="font-family: Anton, sans-serif; font-size: 16px; color: #0B0B0B">OPPTIL 300</span></div>
+        <div style="font-size: 15px; margin-top: 4px; color: #FFE3E4">Hjemmebase · Olav Tryggvasons gt. 5, Trondheim</div>
+      </div>
+      <div style="padding-top: 14px">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px"><span style="font-family: Anton, sans-serif; font-size: 24px; line-height: 1.1">SAMARBEIDSSTEDER</span><span style="font-family: Anton, sans-serif; font-size: 16px; color: #0B0B0B">300+</span></div>
+        <div style="font-size: 15px; margin-top: 4px; color: #FFE3E4">Blir dere flere, finner vi et større lokale.</div>
+      </div>
+    </div>
+    <div style="background: #161616; border-radius: 22px; padding: 24px 28px; display: flex; flex-direction: column; gap: 16px">
+      <div><div style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #9a9a9a">E-POST</div><a href="mailto:info@hoursclub.no" style="display: block; font-size: 18px; font-weight: 600; margin-top: 2px">info@hoursclub.no</a></div>
+      <div><div style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #9a9a9a">TELEFON</div><a href="tel:48390876" style="display: block; font-size: 18px; font-weight: 600; margin-top: 2px">48 39 08 76 (Martin)</a><a href="tel:94246460" style="display: block; font-size: 18px; font-weight: 600; margin-top: 2px">94 24 64 60 (Magnus)</a></div>
+      <div><div style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #9a9a9a">INSTAGRAM</div><a href="https://www.instagram.com/hours.trondheim/" style="display: block; font-size: 18px; font-weight: 600; margin-top: 2px">@hours.trondheim</a></div>
+    </div>
+  </div>
+</section>
+
+<footer style="border-top: 1px solid #222; padding: 48px clamp(20px, 4vw, 48px) 40px">
+  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
+    <img src="assets/img/logo.png" alt="HOURS" style="height: 36px; width: auto; display: block">
+    <div style="color: #B5B5B5; font-size: 15px">Trondheim · <a href="mailto:info@hoursclub.no" style="color: #B5B5B5">info@hoursclub.no</a></div>
+    <a href="https://www.instagram.com/hours.trondheim/" style="font-weight: 600">@hours.trondheim</a>
+  </div>
+</footer>
+
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
