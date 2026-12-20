@@ -17,4 +17,5 @@ input::placeholder, textarea::placeholder { color: #777; }
   .site-nav { display: none !important; flex-direction: column; align-items: center; gap: 16px !important; padding: 22px 20px !important; font-size: 20px !important; }
   .site-nav.is-open { display: flex !important; }
   .book-btn { font-size: 15px !important; padding: 8px 14px !important; }
+  .past-num, .past-more { display: none !important; }
 }
