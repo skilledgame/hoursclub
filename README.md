@@ -38,4 +38,5 @@ Gå deretter til http://localhost:8000.
 - **Lenker som mangler:** på Offentlige fester peker «Del med venner» og de to «Se bilder»-lenkene foreløpig til `#`. Bytt dem ut med riktige lenker. «Kjøp billett» går til Tikkio-siden for Nyttårsfest. Bytt lenken når neste fest legges ut.
 - **Nedtelling på forsiden:** «Om X dager» regnes ut automatisk fra `data-countdown="2026-12-31"` i `index.html`. Bytt datoen (og teksten inni) når neste fest legges ut.
 - **Etter endring i style.css eller main.js:** øk tallet i `?v=2` (til `?v=3` osv.) i alle HTML-filene, så mobiler henter den nye filen og ikke en gammel kopi.
+- **SEO / Google:** Når neste fest legges ut, oppdater `Event`-delen i den strukturerte dataen nederst i `<head>` i `index.html` (navn, dato, bilde, Tikkio-lenke), og datoen `lastmod` i `sitemap.xml`. Nye sider legges til i `sitemap.xml`. Delingsbildet for lenker er `assets/img/deling.jpg` (1200 × 630).
 - **Russeslipp:** flisen på Private fester mangler bilde.
