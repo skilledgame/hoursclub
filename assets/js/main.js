@@ -22,4 +22,34 @@ document.addEventListener('DOMContentLoaded', function () {
     else if (dager === 1) el.textContent = 'I MORGEN';
     else if (dager === 0) el.textContent = 'I KVELD';
   });
+
+  // Bildeserie i toppen av forsiden: bytter hvert 5. sekund.
+  // Pilene (vises ved hover), prikkene og sveip på mobil blar frem og tilbake.
+  var slides = document.querySelectorAll('.hero-slide');
+  if (slides.length > 1) {
+    var dots = document.querySelectorAll('.hero-dots button');
+    var aktiv = 0, timer;
+    function vis(i) {
+      aktiv = (i + slides.length) % slides.length;
+      slides.forEach(function (s, n) { s.classList.toggle('is-active', n === aktiv); });
+      dots.forEach(function (d, n) { d.classList.toggle('is-active', n === aktiv); });
+    }
+    function start() { clearInterval(timer); timer = setInterval(function () { vis(aktiv + 1); }, 5000); }
+    function bla(i) { vis(i); start(); }
+    var prev = document.querySelector('.hero-prev'), next = document.querySelector('.hero-next');
+    if (prev) prev.addEventListener('click', function () { bla(aktiv - 1); });
+    if (next) next.addEventListener('click', function () { bla(aktiv + 1); });
+    dots.forEach(function (d, n) { d.addEventListener('click', function () { bla(n); }); });
+    var hero = document.querySelector('.m-hero'), x0 = null;
+    if (hero) {
+      hero.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      hero.addEventListener('touchend', function (e) {
+        if (x0 === null) return;
+        var dx = e.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(dx) > 40) bla(aktiv + (dx < 0 ? 1 : -1));
+      });
+    }
+    start();
+  }
+
 });
