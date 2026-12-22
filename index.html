@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=5">
+<link rel="stylesheet" href="assets/css/style.css?v=6">
 <!-- Strukturerte data for Google. Bytt ut "Event"-delen når neste fest legges ut. -->
 <script type="application/ld+json">
 {
@@ -91,13 +91,7 @@
 </header>
 
 <section class="m-hero" style="position: relative; height: 620px; overflow: hidden; background: #2a0507">
-  <!-- Bildeserie: bytter hvert 5. sekund, pilene blar frem og tilbake. Første bilde vises hvis JavaScript er av. -->
-  <div class="hero-slides" aria-roledescription="bildeserie">
-    <img class="hero-slide is-active" src="assets/img/hero-dj.jpg" alt="DJ foran rødt teppe og fullt dansegulv på HOURS" style="object-position: center 30%">
-    <img class="hero-slide" src="assets/img/collage-gutter.jpg" alt="Seks gutter i kostyme på HOURS" loading="lazy">
-    <img class="hero-slide" src="assets/img/collage-jenter.jpg" alt="Fire jenter i kostyme på HOURS" loading="lazy">
-    <img class="hero-slide" src="assets/img/collage-dress.jpg" alt="Gjeng i dress og masker foran baren på HOURS" loading="lazy">
-  </div>
+  <img class="m-hero-img" src="assets/img/hero-dj.jpg" alt="DJ foran rødt teppe og fullt dansegulv på HOURS" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block">
   <div class="m-hero-shade" style="position: absolute; inset: 0; background: rgba(0,0,0,0.3)"></div>
   <div class="m-hero-text" style="position: absolute; left: clamp(20px, 6vw, 96px); bottom: 150px; right: 20px; max-width: 760px">
     <div style="display: inline-block; background: #D4141C; font-family: Anton, sans-serif; font-size: 16px; letter-spacing: 0.08em; padding: 6px 14px; border-radius: 6px; margin-bottom: 18px">BYENS ENESTE NATTKLUBB FOR 18+</div>
@@ -107,14 +101,6 @@ STÅR STILLE</h1>
       <a href="#kommende" style="background: #D4141C; font-family: Anton, sans-serif; font-size: 20px; letter-spacing: 0.04em; padding: 16px 30px; border-radius: 12px">SE KOMMENDE FESTER</a>
       <a href="private-fester" style="background: #fff; color: #0B0B0B; font-family: Anton, sans-serif; font-size: 20px; letter-spacing: 0.04em; padding: 16px 30px; border-radius: 12px">BOOK PRIVAT FEST</a>
     </div>
-  </div>
-  <button type="button" class="hero-arrow hero-prev" aria-label="Forrige bilde">‹</button>
-  <button type="button" class="hero-arrow hero-next" aria-label="Neste bilde">›</button>
-  <div class="hero-dots">
-    <button type="button" class="is-active" aria-label="Bilde 1"></button>
-    <button type="button" aria-label="Bilde 2"></button>
-    <button type="button" aria-label="Bilde 3"></button>
-    <button type="button" aria-label="Bilde 4"></button>
   </div>
   <svg class="m-hero-curve" aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: 90px; display: block"><path d="M0 90 L0 40 Q720 -30 1440 40 L1440 90 Z" fill="#0B0B0B"/></svg>
 </section>
@@ -229,6 +215,6 @@ STÅR STILLE</h1>
 </footer>
 
 </div>
-<script src="assets/js/main.js?v=5"></script>
+<script src="assets/js/main.js?v=6"></script>
 </body>
 </html>
