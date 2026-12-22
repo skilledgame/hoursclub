@@ -35,5 +35,5 @@ Gå deretter til http://localhost:8000.
 **Skjemaet på Book fest** sendes via [FormSubmit](https://formsubmit.co) til info@hoursclub.no. Det trengs ingen konto. Første gang noen sender skjemaet, kommer det en e-post til info@hoursclub.no med en lenke som må trykkes for å aktivere skjemaet. Etter det kommer alle forespørsler rett på e-post.
 ## Gjenstår
 
-- **Lenker som mangler:** på Offentlige fester peker «Kjøp billett» (Tikkio), «Del med venner» og de to «Se bilder»-knappene foreløpig til `#`. Bytt dem ut med riktige lenker.
+- **Lenker som mangler:** på Offentlige fester peker «Del med venner» og de to «Se bilder»-lenkene foreløpig til `#`. Bytt dem ut med riktige lenker. «Kjøp billett» går til Tikkio-siden for Nyttårsfest. Bytt lenken når neste fest legges ut.
 - **Russeslipp:** flisen på Private fester mangler bilde.
