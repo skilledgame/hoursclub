@@ -19,3 +19,63 @@ input::placeholder, textarea::placeholder { color: #777; }
   .book-btn { font-size: 15px !important; padding: 8px 14px !important; }
   .past-num, .past-more { display: none !important; }
 }
+/* Mobil: kortere og tettere sider */
+@media (max-width: 760px) {
+  /* Forsiden: festkortene */
+  .m-hide { display: none !important; }
+  .m-bignum { font-size: 96px !important; margin: 8px 0 12px !important; }
+  .m-poster { max-width: 230px; margin: 0 auto; }
+
+  /* Offentlige fester: info i to kolonner */
+  .m-half { flex: 1 1 calc(50% - 6px) !important; min-width: 0; box-sizing: border-box; padding: 12px !important; }
+  .m-half > div:last-child { font-size: 17px !important; }
+
+  /* Knapper side om side */
+  a[style*="font-size: 20px"][style*="padding: 16px"],
+  a[style*="font-size: 20px"][style*="padding: 14px"] { font-size: 17px !important; padding: 13px 20px !important; }
+
+  /* Private fester: lavere bilder */
+  .m-wide { aspect-ratio: 16 / 10 !important; }
+  .m-plus { font-size: 110px !important; }
+  .m-chip { font-size: 16px !important; padding: 9px 16px !important; }
+
+  /* Kommende events: to plakater per rad */
+  .m-grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
+  .m-grid2 article > div { padding: 10px 12px 12px !important; }
+  .m-grid2 article > div > div:first-child { font-size: 10px !important; }
+  .m-grid2 article > div > div:last-child { font-size: 18px !important; }
+
+  /* Om oss: tall og tekst på én linje */
+  .m-stat { display: grid; grid-template-columns: 104px 1fr; column-gap: 16px; align-items: center; padding: 18px 20px !important; }
+  .m-stat > div:first-child { grid-row: span 2; font-size: 44px !important; }
+  .m-stat > div:nth-child(2) { margin-top: 0 !important; font-size: 20px !important; }
+}
+
+/* Mobil: toppbildet har samme smale format som på PC, med teksten oppå og kurven nederst */
+@media (max-width: 760px) {
+  .m-hero { height: auto !important; aspect-ratio: 1440 / 620; min-height: 205px; }
+  .m-hero-text { left: 20px !important; right: 20px !important; bottom: 30px !important; }
+  .m-hero .m-hero-text > div:first-child { font-size: 11px !important; padding: 4px 8px !important; border-radius: 4px !important; margin-bottom: 8px !important; }
+  .m-hero .m-hero-text h1 { font-size: 30px !important; margin-bottom: 10px !important; }
+  .m-hero .m-hero-text a[style] { font-size: 13px !important; padding: 8px 12px !important; border-radius: 8px !important; }
+  .m-hero-text > div:last-child { gap: 8px !important; }
+  .m-hero-curve { height: 26px !important; }
+}
+
+/* Mobil: Fester som sveip-kort */
+@media (max-width: 760px) {
+  .d-only { display: none !important; }
+  .m-only.m-swipe { display: flex !important; }
+  .m-swipe::-webkit-scrollbar { display: none; }
+}
+
+/* Mobil: «To klubber i én» – bildet fyller hele kortet, teksten ligger oppå med 20 % svart bak (ingen skygge) */
+@media (max-width: 760px) {
+  .m-tile { height: 400px !important; border-radius: 20px !important; background: #0B0B0B !important; }
+  .m-tile > div:nth-child(2) { display: none !important; }
+  .m-tile > div:nth-child(3) { top: 14px !important; left: 14px !important; font-size: 13px !important; padding: 5px 10px !important; }
+  .m-tile > div:last-child { left: 0 !important; right: 0 !important; bottom: 0 !important; padding: 48px 18px 20px; background: linear-gradient(to bottom, rgba(0,0,0,0) 0, rgba(0,0,0,0.2) 44px, rgba(0,0,0,0.2) 100%); }
+  .m-tile > div:last-child > div { font-size: 32px !important; }
+  .m-tile > div:last-child > p { font-size: 15px !important; margin: 8px 0 16px !important; color: #fff !important; }
+  .m-tile > div:last-child > span { font-size: 15px !important; padding: 11px 18px !important; border-radius: 10px !important; }
+}
