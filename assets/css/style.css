@@ -79,3 +79,13 @@ input::placeholder, textarea::placeholder { color: #777; }
   .m-tile > div:last-child > p { font-size: 15px !important; margin: 8px 0 16px !important; color: #fff !important; }
   .m-tile > div:last-child > span { font-size: 15px !important; padding: 11px 18px !important; border-radius: 10px !important; }
 }
+
+/* Mobil: 1-2-3 som loddrett tidslinje, tall til venstre og tekst til høyre */
+@media (max-width: 760px) {
+  .m-steps { flex-direction: column; flex-wrap: nowrap !important; gap: 40px !important; }
+  .m-steps-line { display: none; }
+  .m-step { flex: none !important; display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 20px; }
+  .m-step > div:first-child { grid-row: span 2; width: 64px !important; height: 64px !important; font-size: 30px !important; }
+  .m-step > div:nth-child(2) { margin: 4px 0 6px !important; font-size: 26px !important; line-height: 1.15; }
+  .m-step:not(:last-child)::before { content: ""; position: absolute; left: 31px; top: 64px; bottom: -40px; width: 2px; background: #0B0B0B; opacity: 0.35; }
+}
