@@ -98,8 +98,9 @@
 
 <section style="max-width: 1240px; margin: 0 auto; padding: 60px clamp(20px, 4vw, 48px) 40px">
   <div style="font-family: Anton, sans-serif; font-size: 16px; letter-spacing: 0.12em; color: #FF4A50; margin-bottom: 12px">HVOR HOLDES FESTEN?</div>
-  <h2 style="margin: 0 0 56px; font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(44px, 5.5vw, 72px); line-height: 0.95">HVOR MANGE BLIR DERE?</h2>
-  <div style="position: relative; height: 56px; margin: 0 14px 40px">
+  <h2 class="m-scale-title" style="margin: 0 0 56px; font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(44px, 5.5vw, 72px); line-height: 0.95">HVOR MANGE BLIR DERE?</h2>
+  <div class="m-scale">
+  <div class="d-only" style="position: relative; height: 56px; margin: 0 14px 40px">
     <div style="position: absolute; left: 0; width: 60%; top: 0; height: 4px; background: #D4141C"></div>
     <div style="position: absolute; left: 60%; right: 0; top: 0; height: 0; border-top: 4px dashed #555"></div>
       <div style="position: absolute; left: 0%; top: -8px; width: 2px; height: 18px; background: #fff"></div><div style="position: absolute; left: 0%; top: 20px; transform: translateX(-50%); font-family: Anton, sans-serif; font-size: 16px; color: #9a9a9a">0</div>
@@ -109,7 +110,14 @@
     <div style="position: absolute; right: 0; top: 20px; font-family: Anton, sans-serif; font-size: 16px; color: #9a9a9a">300+ →</div>
     <div style="position: absolute; left: 60%; top: -12px; width: 28px; height: 28px; border-radius: 50%; background: #0B0B0B; border: 4px solid #D4141C; transform: translateX(-50%)"></div>
   </div>
-  <div style="display: flex; flex-wrap: wrap; gap: 28px 0">
+  <div class="m-scale-v" aria-hidden="true" style="display: none">
+      <div style="position: absolute; left: 51px; top: 0; width: 4px; height: 240px; background: #D4141C"></div>
+      <div style="position: absolute; left: 51px; top: 240px; height: 160px; border-left: 4px dashed #555"></div>
+      <div style="position: absolute; left: 44px; top: 0px; width: 18px; height: 2px; background: #fff"></div><div style="position: absolute; left: 0; width: 34px; text-align: right; top: 0px; transform: translateY(-50%); font-family: Anton, sans-serif; font-size: 16px; line-height: 1; color: #9a9a9a">0</div><div style="position: absolute; left: 44px; top: 80px; width: 18px; height: 2px; background: #fff"></div><div style="position: absolute; left: 0; width: 34px; text-align: right; top: 80px; transform: translateY(-50%); font-family: Anton, sans-serif; font-size: 16px; line-height: 1; color: #9a9a9a">100</div><div style="position: absolute; left: 44px; top: 160px; width: 18px; height: 2px; background: #fff"></div><div style="position: absolute; left: 0; width: 34px; text-align: right; top: 160px; transform: translateY(-50%); font-family: Anton, sans-serif; font-size: 16px; line-height: 1; color: #9a9a9a">200</div><div style="position: absolute; left: 44px; top: 240px; width: 18px; height: 2px; background: #fff"></div><div style="position: absolute; left: 0; width: 34px; text-align: right; top: 240px; transform: translateY(-50%); font-family: Anton, sans-serif; font-size: 16px; line-height: 1; color: #9a9a9a">300</div>
+      <div style="position: absolute; left: 39px; top: 227px; width: 20px; height: 20px; border-radius: 50%; background: #0B0B0B; border: 4px solid #D4141C"></div>
+      <div style="position: absolute; left: 0; width: 38px; text-align: right; top: 392px; font-family: Anton, sans-serif; font-size: 16px; line-height: 1; color: #9a9a9a">300+</div>
+    </div>
+  <div class="m-scale-text" style="display: flex; flex-wrap: wrap; gap: 28px 0">
     <div style="flex: 3 1 420px; min-width: 0; padding-right: 32px">
       <div style="font-family: Anton, sans-serif; font-size: 15px; letter-spacing: 0.12em; color: #FF4A50; margin-bottom: 8px">0–300 GJESTER</div>
       <div style="font-family: Anton, sans-serif; font-size: 36px; line-height: 1">ULVEN SCENE</div>
@@ -120,6 +128,7 @@
       <div style="font-family: Anton, sans-serif; font-size: 36px; line-height: 1">SAMARBEIDSSTEDER</div>
       <p style="margin: 10px 0 0; color: #B5B5B5; font-size: 16px; line-height: 1.55">Flere enn 300? Vi finner lokalet som passer og arrangerer resten.</p>
     </div>
+  </div>
   </div>
 </section>
 

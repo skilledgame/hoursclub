@@ -89,3 +89,15 @@ input::placeholder, textarea::placeholder { color: #777; }
   .m-step > div:nth-child(2) { margin: 4px 0 6px !important; font-size: 26px !important; line-height: 1.15; }
   .m-step:not(:last-child)::before { content: ""; position: absolute; left: 31px; top: 64px; bottom: -40px; width: 2px; background: #0B0B0B; opacity: 0.35; }
 }
+
+/* Mobil: «Hvor mange blir dere?» som loddrett skala, tekst til høyre */
+@media (max-width: 760px) {
+  .m-scale-title { margin-bottom: 40px !important; }
+  .m-scale { position: relative; min-height: 400px; }
+  .m-scale-v { display: block !important; position: absolute; left: 0; top: 0; width: 70px; height: 400px; }
+  .m-scale-text { display: block !important; padding-left: 88px; }
+  .m-scale-text > div { padding-right: 0 !important; }
+  .m-scale-text > div:first-child { box-sizing: border-box; padding-top: 40px; min-height: 262px; }
+  .m-scale-text > div > div:nth-child(2) { font-size: min(30px, 8vw) !important; line-height: 1.05 !important; }
+  .m-scale-text > div > p { margin-top: 8px !important; line-height: 1.5 !important; }
+}
