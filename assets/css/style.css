@@ -101,3 +101,11 @@ input::placeholder, textarea::placeholder { color: #777; }
   .m-scale-text > div > div:nth-child(2) { font-size: min(30px, 8vw) !important; line-height: 1.05 !important; }
   .m-scale-text > div > p { margin-top: 8px !important; line-height: 1.5 !important; }
 }
+
+/* Mobil: «Godt å vite» som samtale */
+@media (max-width: 760px) {
+  .m-chat { padding-top: 60px !important; padding-bottom: 60px !important; }
+  .m-chat h2 { text-align: left !important; margin-bottom: 30px !important; }
+  .m-chat-q { max-width: 86% !important; padding: 12px 18px !important; font-size: 21px !important; }
+  .m-chat-a { max-width: 86% !important; padding: 14px 18px !important; font-size: 16px !important; margin-bottom: 18px !important; }
+}
